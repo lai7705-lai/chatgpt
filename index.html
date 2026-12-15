@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f5ef">
+  <meta name="theme-color" content="#fff7f9">
   <meta name="description" content="沐日製皂，為日常留一點溫柔。以植物油與天然香氣，手工製作每一顆安心好皂。">
   <title>沐日製皂｜把日常洗成喜歡的樣子</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,14 +12,14 @@
   <style>
      
     :root {
-      --paper: #f7f5ef;
-      --cream: #efece1;
-      --ink: #30362c;
-      --muted: #777b6e;
-      --green: #566a4f;
-      --green-dark: #3e503a;
-      --line: #deddd3;
-      --white: #fffefa;
+      --paper: #fff7f9;
+      --cream: #f8e8ef;
+      --ink: #46343b;
+      --muted: #927681;
+      --pink: #c96f91;
+      --pink-dark: #944d67;
+      --line: #ecd5dd;
+      --white: #fffafb;
       --serif: "Noto Serif TC", Georgia, serif;
       --sans: "DM Sans", "Noto Sans TC", sans-serif;
     }
@@ -43,20 +43,20 @@
       align-items: center;
       justify-content: center;
       padding: 7px 16px;
-      background: var(--green-dark);
-      color: #f7f5ef;
+      background: var(--pink-dark);
+      color: #fffafb;
       font-size: 11px;
       letter-spacing: .13em;
       text-align: center;
     }
-    .announcement span { margin: 0 8px; color: #d7d9c9; }
+    .announcement span { margin: 0 8px; color: #f7cad8; }
     .header {
       height: 78px;
       display: grid;
       grid-template-columns: 1fr auto 1fr;
       align-items: center;
       padding: 0 7.1%;
-      border-bottom: 1px solid rgba(48, 54, 44, .1);
+      border-bottom: 1px solid rgba(70, 52, 59, .1);
       background: var(--paper);
     }
     .nav-links { display: flex; align-items: center; gap: 29px; }
@@ -65,16 +65,16 @@
       letter-spacing: .06em;
       transition: color .2s ease;
     }
-    .nav-links a:hover, .cart-trigger:hover { color: var(--green); }
+    .nav-links a:hover, .cart-trigger:hover { color: var(--pink); }
     .brand { display: flex; align-items: center; gap: 10px; }
     .brand-mark {
       width: 31px;
       height: 31px;
       display: grid;
       place-items: center;
-      border: 1px solid var(--green);
+      border: 1px solid var(--pink);
       border-radius: 50%;
-      color: var(--green);
+      color: var(--pink);
       font-family: var(--serif);
       font-size: 17px;
     }
@@ -101,7 +101,7 @@
       display: grid;
       place-items: center;
       border-radius: 50%;
-      background: var(--green);
+      background: var(--pink);
       color: white;
       font-size: 10px;
     }
@@ -125,7 +125,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--green);
+      color: var(--pink);
       font-size: 10px;
       font-weight: 600;
       letter-spacing: .19em;
@@ -142,7 +142,7 @@
       letter-spacing: .035em;
       line-height: 1.42;
     }
-    .hero h1 em { color: var(--green); font-style: normal; }
+    .hero h1 em { color: var(--pink); font-style: normal; }
     .hero-description {
       max-width: 365px;
       margin-bottom: 31px;
@@ -158,14 +158,14 @@
       justify-content: center;
       gap: 19px;
       padding: 0 22px;
-      border: 1px solid var(--green);
-      background: var(--green);
+      border: 1px solid var(--pink);
+      background: var(--pink);
       color: white;
       font-size: 12px;
       letter-spacing: .1em;
       transition: background .2s ease, color .2s ease;
     }
-    .button-primary:hover { background: var(--green-dark); }
+    .button-primary:hover { background: var(--pink-dark); }
     .button-primary svg { width: 15px; height: 15px; }
     .hero-note {
       display: flex;
@@ -176,7 +176,7 @@
       letter-spacing: .04em;
     }
     .hero-note span { display: flex; align-items: center; gap: 7px; }
-    .hero-note svg { width: 14px; height: 14px; color: var(--green); }
+    .hero-note svg { width: 14px; height: 14px; color: var(--pink); }
     .hero-image-wrap { position: relative; min-height: 500px; padding: 39px 0 39px 14px; }
     .hero-image {
       width: 100%;
@@ -195,10 +195,10 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      border: 1px solid rgba(247, 245, 239, .8);
+      border: 1px solid rgba(255, 247, 249, .8);
       border-radius: 50%;
-      background: rgba(247, 245, 239, .92);
-      color: var(--green);
+      background: rgba(255, 247, 249, .92);
+      color: var(--pink);
       text-align: center;
       transform: rotate(7deg);
     }
@@ -211,11 +211,11 @@
       padding: 24px 7.1%;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
-      background: #f1efe7;
+      background: #fdf0f4;
     }
     .value-item { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 8px; }
     .value-item + .value-item { border-left: 1px solid var(--line); }
-    .value-icon { width: 27px; height: 27px; color: var(--green); }
+    .value-icon { width: 27px; height: 27px; color: var(--pink); }
     .value-item strong { display: block; font-family: var(--serif); font-size: 12px; font-weight: 500; letter-spacing: .08em; }
     .value-item small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; letter-spacing: .025em; }
 
@@ -234,8 +234,8 @@
       align-items: center;
       gap: 9px;
       padding-bottom: 6px;
-      border-bottom: 1px solid var(--green);
-      color: var(--green);
+      border-bottom: 1px solid var(--pink);
+      color: var(--pink);
       font-size: 11px;
       letter-spacing: .08em;
     }
@@ -252,7 +252,7 @@
       cursor: pointer;
       transition: all .2s ease;
     }
-    .filter-button:hover, .filter-button.active { border-color: var(--green); background: var(--green); color: white; }
+    .filter-button:hover, .filter-button.active { border-color: var(--pink); background: var(--pink); color: white; }
     .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
     .product-card { min-width: 0; }
     .product-image-wrap { position: relative; overflow: hidden; background: var(--cream); }
@@ -263,8 +263,8 @@
       top: 12px;
       left: 12px;
       padding: 6px 9px;
-      background: rgba(247, 245, 239, .92);
-      color: var(--green-dark);
+      background: rgba(255, 247, 249, .92);
+      color: var(--pink-dark);
       font-size: 9px;
       letter-spacing: .06em;
     }
@@ -288,7 +288,7 @@
       cursor: pointer;
       transition: background .2s ease, border-color .2s ease, color .2s ease;
     }
-    .add-button:hover { border-color: var(--green); background: var(--green); color: white; }
+    .add-button:hover { border-color: var(--pink); background: var(--pink); color: white; }
     .add-button svg { width: 14px; height: 14px; }
     .product-card[hidden] { display: none; }
 
@@ -296,24 +296,24 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       min-height: 400px;
-      background: #e9e9de;
+      background: #f6e4ea;
     }
     .story-image { width: 100%; height: 100%; min-height: 400px; object-fit: cover; }
     .story-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 58px 12%; }
     .story-copy .eyebrow { margin-bottom: 16px; }
     .story-copy h2 { margin-bottom: 17px; line-height: 1.55; }
-    .story-copy p { max-width: 400px; margin-bottom: 23px; color: #686e61; font-size: 12px; letter-spacing: .04em; line-height: 2.1; }
-    .text-link { display: inline-flex; align-items: center; gap: 9px; padding-bottom: 5px; border-bottom: 1px solid var(--green); color: var(--green); font-size: 11px; letter-spacing: .1em; }
+    .story-copy p { max-width: 400px; margin-bottom: 23px; color: #7d626c; font-size: 12px; letter-spacing: .04em; line-height: 2.1; }
+    .text-link { display: inline-flex; align-items: center; gap: 9px; padding-bottom: 5px; border-bottom: 1px solid var(--pink); color: var(--pink); font-size: 11px; letter-spacing: .1em; }
     .text-link svg { width: 14px; height: 14px; }
 
     .newsletter { padding: 67px 20px 70px; text-align: center; }
     .newsletter .eyebrow { justify-content: center; margin-bottom: 13px; }
     .newsletter h2 { margin-bottom: 9px; font-family: var(--serif); font-size: 25px; font-weight: 500; letter-spacing: .1em; }
     .newsletter p { margin-bottom: 22px; color: var(--muted); font-size: 11px; letter-spacing: .04em; }
-    .newsletter-form { width: min(390px, 100%); display: flex; margin: 0 auto; border-bottom: 1px solid #96998c; }
+    .newsletter-form { width: min(390px, 100%); display: flex; margin: 0 auto; border-bottom: 1px solid #c9a5b2; }
     .newsletter-form input { width: 100%; min-width: 0; padding: 12px 4px; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 11px; }
-    .newsletter-form button { padding: 0 5px 0 15px; border: 0; background: transparent; color: var(--green); font-size: 11px; letter-spacing: .1em; cursor: pointer; }
-    .newsletter-message { min-height: 18px; margin-top: 10px; color: var(--green); font-size: 11px; }
+    .newsletter-form button { padding: 0 5px 0 15px; border: 0; background: transparent; color: var(--pink); font-size: 11px; letter-spacing: .1em; cursor: pointer; }
+    .newsletter-message { min-height: 18px; margin-top: 10px; color: var(--pink); font-size: 11px; }
     .footer { padding: 24px 7.1%; border-top: 1px solid var(--line); }
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .footer-brand { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 13px; letter-spacing: .1em; }
@@ -321,7 +321,7 @@
     .footer-note, .footer-links { color: var(--muted); font-size: 9px; letter-spacing: .05em; }
     .footer-links { display: flex; gap: 17px; }
 
-    .drawer-backdrop { position: fixed; inset: 0; z-index: 9; background: rgba(25, 30, 24, .38); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
+    .drawer-backdrop { position: fixed; inset: 0; z-index: 9; background: rgba(70, 52, 59, .38); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
     .drawer-backdrop.open { opacity: 1; visibility: visible; }
     .cart-drawer {
       position: fixed;
@@ -334,7 +334,7 @@
       flex-direction: column;
       padding: 25px;
       background: var(--paper);
-      box-shadow: -10px 0 35px rgba(35, 38, 31, .12);
+      box-shadow: -10px 0 35px rgba(70, 52, 59, .12);
       transform: translateX(102%);
       transition: transform .28s ease;
     }
@@ -355,15 +355,15 @@
     .cart-item-price { padding-top: 4px; font-size: 11px; white-space: nowrap; }
     .cart-footer { padding-top: 17px; border-top: 1px solid var(--line); }
     .subtotal { display: flex; justify-content: space-between; margin-bottom: 15px; font-size: 12px; }
-    .checkout-button { width: 100%; min-height: 47px; border: 0; background: var(--green); color: white; font-size: 11px; letter-spacing: .12em; cursor: pointer; }
-    .checkout-button:hover { background: var(--green-dark); }
+    .checkout-button { width: 100%; min-height: 47px; border: 0; background: var(--pink); color: white; font-size: 11px; letter-spacing: .12em; cursor: pointer; }
+    .checkout-button:hover { background: var(--pink-dark); }
     .toast {
       position: fixed;
       right: 22px;
       bottom: 22px;
       z-index: 12;
       padding: 13px 18px;
-      background: var(--green-dark);
+      background: var(--pink-dark);
       color: white;
       font-size: 11px;
       letter-spacing: .04em;

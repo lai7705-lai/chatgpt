@@ -14,8 +14,9 @@
     :root {
       --paper: #fff7f9;
       --cream: #f8e8ef;
-      --ink: #46343b;
-      --muted: #927681;
+      --ink: #87ceeb;
+      --muted: #87ceeb;
+      --sky: #87ceeb;
       --pink: #c96f91;
       --pink-dark: #944d67;
       --line: #ecd5dd;
@@ -44,12 +45,12 @@
       justify-content: center;
       padding: 7px 16px;
       background: var(--pink-dark);
-      color: #fffafb;
+      color: var(--sky);
       font-size: 11px;
       letter-spacing: .13em;
       text-align: center;
     }
-    .announcement span { margin: 0 8px; color: #f7cad8; }
+    .announcement span { margin: 0 8px; color: var(--sky); }
     .header {
       height: 78px;
       display: grid;
@@ -65,7 +66,7 @@
       letter-spacing: .06em;
       transition: color .2s ease;
     }
-    .nav-links a:hover, .cart-trigger:hover { color: var(--pink); }
+    .nav-links a:hover, .cart-trigger:hover { color: var(--sky); }
     .brand { display: flex; align-items: center; gap: 10px; }
     .brand-mark {
       width: 31px;
@@ -74,7 +75,7 @@
       place-items: center;
       border: 1px solid var(--pink);
       border-radius: 50%;
-      color: var(--pink);
+      color: var(--sky);
       font-family: var(--serif);
       font-size: 17px;
     }
@@ -125,7 +126,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      color: var(--pink);
+      color: var(--sky);
       font-size: 10px;
       font-weight: 600;
       letter-spacing: .19em;
@@ -143,7 +144,7 @@
       line-height: 1.22;
       text-shadow: 0 2px 0 rgba(201, 111, 145, .08);
     }
-    .hero h1 em { color: var(--pink); font-style: normal; }
+    .hero h1 em { color: var(--sky); font-style: normal; }
     .hero-description {
       max-width: 365px;
       margin-bottom: 31px;
@@ -177,7 +178,7 @@
       letter-spacing: .04em;
     }
     .hero-note span { display: flex; align-items: center; gap: 7px; }
-    .hero-note svg { width: 14px; height: 14px; color: var(--pink); }
+    .hero-note svg { width: 14px; height: 14px; color: var(--sky); }
     .hero-image-wrap { position: relative; min-height: 500px; padding: 39px 0 39px 14px; }
     .hero-image {
       width: 100%;
@@ -199,7 +200,7 @@
       border: 1px solid rgba(255, 247, 249, .8);
       border-radius: 50%;
       background: rgba(255, 247, 249, .92);
-      color: var(--pink);
+      color: var(--sky);
       text-align: center;
       transform: rotate(7deg);
     }
@@ -216,7 +217,7 @@
     }
     .value-item { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 8px; }
     .value-item + .value-item { border-left: 1px solid var(--line); }
-    .value-icon { width: 27px; height: 27px; color: var(--pink); }
+    .value-icon { width: 27px; height: 27px; color: var(--sky); }
     .value-item strong { display: block; font-family: var(--serif); font-size: 12px; font-weight: 500; letter-spacing: .08em; }
     .value-item small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; letter-spacing: .025em; }
 
@@ -236,7 +237,7 @@
       gap: 9px;
       padding-bottom: 6px;
       border-bottom: 1px solid var(--pink);
-      color: var(--pink);
+      color: var(--sky);
       font-size: 11px;
       letter-spacing: .08em;
     }
@@ -265,7 +266,7 @@
       left: 12px;
       padding: 6px 9px;
       background: rgba(255, 247, 249, .92);
-      color: var(--pink-dark);
+      color: var(--sky);
       font-size: 9px;
       letter-spacing: .06em;
     }
@@ -303,8 +304,8 @@
     .story-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 58px 12%; }
     .story-copy .eyebrow { margin-bottom: 16px; }
     .story-copy h2 { margin-bottom: 17px; line-height: 1.55; }
-    .story-copy p { max-width: 400px; margin-bottom: 23px; color: #7d626c; font-size: 12px; letter-spacing: .04em; line-height: 2.1; }
-    .text-link { display: inline-flex; align-items: center; gap: 9px; padding-bottom: 5px; border-bottom: 1px solid var(--pink); color: var(--pink); font-size: 11px; letter-spacing: .1em; }
+    .story-copy p { max-width: 400px; margin-bottom: 23px; color: var(--sky); font-size: 12px; letter-spacing: .04em; line-height: 2.1; }
+    .text-link { display: inline-flex; align-items: center; gap: 9px; padding-bottom: 5px; border-bottom: 1px solid var(--pink); color: var(--sky); font-size: 11px; letter-spacing: .1em; }
     .text-link svg { width: 14px; height: 14px; }
 
     .newsletter { padding: 67px 20px 70px; text-align: center; }
@@ -313,8 +314,8 @@
     .newsletter p { margin-bottom: 22px; color: var(--muted); font-size: 11px; letter-spacing: .04em; }
     .newsletter-form { width: min(390px, 100%); display: flex; margin: 0 auto; border-bottom: 1px solid #c9a5b2; }
     .newsletter-form input { width: 100%; min-width: 0; padding: 12px 4px; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 11px; }
-    .newsletter-form button { padding: 0 5px 0 15px; border: 0; background: transparent; color: var(--pink); font-size: 11px; letter-spacing: .1em; cursor: pointer; }
-    .newsletter-message { min-height: 18px; margin-top: 10px; color: var(--pink); font-size: 11px; }
+    .newsletter-form button { padding: 0 5px 0 15px; border: 0; background: transparent; color: var(--sky); font-size: 11px; letter-spacing: .1em; cursor: pointer; }
+    .newsletter-message { min-height: 18px; margin-top: 10px; color: var(--sky); font-size: 11px; }
     .footer { padding: 24px 7.1%; border-top: 1px solid var(--line); }
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .footer-brand { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 13px; letter-spacing: .1em; }
